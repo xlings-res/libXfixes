@@ -12,6 +12,7 @@ and fails elsewhere, which is
 |---|---|
 | version | `6.0.1` |
 | upstream | https://xorg.freedesktop.org/archive/individual/lib/libXfixes-6.0.1.tar.xz |
+| licence | MIT |
 | sha256 | `9e52c227f93b668a2c8fc1ee4c0768226c3e9168010a32466a95339d27dd6974` |
 | recipe | [`xim-pkgindex/pkgs/l/libXfixes.lua`](https://github.com/openxlings/xim-pkgindex/blob/main/pkgs/l/libXfixes.lua) |
 
